@@ -16,7 +16,7 @@
 
 ## 📸 Preview
 
-![GSAP Course Preview](https://github.com/frontend-mastery12/GSAP-Course/blob/0d294d6e503caac42dc4ed096221efe2a27f7d3f/GSAP_COURSE-Thumbnail.png)
+![GSAP Course Preview](https://github.com/frontend-mastery12/GSAP-Course/blob/0abe90a901a504c4121d04ed987c595aa5b0fb6b/GSAP-Course.png)
 
 ---
 
